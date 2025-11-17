@@ -1,0 +1,15 @@
+# Variables de entorno
+.env
+
+# Archivos de log
+eventos_hikvision.txt
+
+# Archivos temporales de Windows
+Thumbs.db
+desktop.ini
+
+# Archivos temporales de editores
+*.swp
+*.swo
+*~
+.DS_Store
